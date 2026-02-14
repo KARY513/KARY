@@ -1,0 +1,15 @@
+# Cloudflare Pages 配置文件
+name = "nextfolio"
+compatibility_date = "2024-01-01"
+
+# Pages 项目配置
+pages_build_output_dir = "."
+
+# 环境变量（需要在 Cloudflare Dashboard 中设置）
+[vars]
+GITHUB_USERNAME = "你的GitHub用户名"
+
+# 生产环境
+[env.production]
+# GITHUB_TOKEN 需要在 Cloudflare Dashboard 的 Settings > Environment variables 中设置
+# 不要在这里直接写 token！

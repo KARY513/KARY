@@ -1,0 +1,22 @@
+{
+  "name": "nextfolio",
+  "version": "1.0.0",
+  "description": "视频解析 & GitHub 项目展示平台",
+  "scripts": {
+    "dev": "wrangler pages dev .",
+    "deploy": "wrangler pages deploy . --project-name=nextfolio",
+    "login": "wrangler login"
+  },
+  "keywords": [
+    "cloudflare",
+    "pages",
+    "serverless",
+    "video-parser",
+    "github-api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
